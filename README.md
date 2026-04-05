@@ -60,7 +60,7 @@ This dashboard implements a **Viewer** and **Admin** role toggle.
 ### Installation
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/Adityaganesh04/finance-dashboard.git
 
 # Navigate into the directory
 cd finance-dashboard
